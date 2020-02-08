@@ -1,0 +1,1 @@
+this is the documentation page for the simple cmake project
